@@ -1,4 +1,4 @@
-# Open PS2 Loader
+# Mi Open PS2 Loader
 
 ![logo](https://github.com/ps2homebrew/Open-PS2-Loader/blob/master/gfx/logo.png)
 
